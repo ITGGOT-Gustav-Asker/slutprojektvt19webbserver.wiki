@@ -20,3 +20,5 @@ Vad gick bra och vad gick dåligt?
 
 Vad skall jag göra nästa lektion?
 Nästa lektion så skall jag lösa sessions samt göra ett ER diagram. Om det finns tid över kan jag börja jobba på ett sätt att posta saker på sin blogg, efter man loggat in. 
+
+--------------------------------------------------------------------------------------------------------------------------

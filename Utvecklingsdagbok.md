@@ -22,3 +22,14 @@ Vad skall jag göra nästa lektion?
 Nästa lektion så skall jag lösa sessions samt göra ett ER diagram. Om det finns tid över kan jag börja jobba på ett sätt att posta saker på sin blogg, efter man loggat in. 
 
 --------------------------------------------------------------------------------------------------------------------------
+
+Datum 2019-04-11
+
+Vad har jag gjort idag?
+Idag har jag jobbat vidare på sessions, spelat 4 i rad och börjat på en NTI Awards novell. Emil var sjuk idag så hade lite svårare att fokusera. 
+
+Vad gick bra och vad gick dåligt?
+Som sagt så var det lite svårare att fokusera, det som gick bra var att allting funkar än så länge.
+
+Vad skall jag göra nästa lektion? 
+Nästa lektion skall jag lösa så att man kan posta saker, "ide på hur man kan lösa det är att lägga in inläggen i databasen så att man hämtar inläggen i "feedet" och när man postar lägger man in det där". Måste därför göra ett nytt table i Databasen och fixa koden som kopplar ihop inlägg med användare samt fixa så att det faktiskt dyker upp i browsern. 

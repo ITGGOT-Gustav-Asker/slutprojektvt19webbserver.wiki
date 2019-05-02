@@ -32,4 +32,16 @@ Vad gick bra och vad gick dåligt?
 Som sagt så var det lite svårare att fokusera, det som gick bra var att allting funkar än så länge.
 
 Vad skall jag göra nästa lektion? 
-Nästa lektion skall jag lösa så att man kan posta saker, "ide på hur man kan lösa det är att lägga in inläggen i databasen så att man hämtar inläggen i "feedet" och när man postar lägger man in det där". Måste därför göra ett nytt table i Databasen och fixa koden som kopplar ihop inlägg med användare samt fixa så att det faktiskt dyker upp i browsern. 
+Nästa lektion skall jag lösa så att man kan posta saker, "ide på hur man kan lösa det är att lägga in inläggen i databasen så att man hämtar inläggen i "feedet" och när man postar lägger man in det där". Måste därför göra ett nytt table i Databasen och fixa koden som kopplar ihop inlägg med användare samt fixa så att det faktiskt dyker upp i browsern.
+--------------------------------------------------------------------------------------------------------------------------
+
+Datum 2019-05-02 
+
+Vad har jag gjort idag? 
+Idag p.g.a problem med laddare har jag inte utfört lika mycket som jag hade hoppats på. Jag har påbörjat ett Posting system, men tyvärr inte hunnit avsluta det. 
+
+Vad gick bra och vad gick dåligt?
+Jag fick mycket tänkt på hur det skulle se ut, hur jag skulle designa det. Jag har även gjort ett ER-DIAGRAM, det som gick dåligt var som sagt bristen på laddare. 
+
+Vad skall jag göra nästa gång?
+Nästa gång skall jag eventuellt försöka avsluta mitt post system, och fortsätta jobba med sidan i helhet.  

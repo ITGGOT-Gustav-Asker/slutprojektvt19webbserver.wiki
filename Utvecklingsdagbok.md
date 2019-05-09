@@ -44,4 +44,16 @@ Vad gick bra och vad gick dåligt?
 Jag fick mycket tänkt på hur det skulle se ut, hur jag skulle designa det. Jag har även gjort ett ER-DIAGRAM, det som gick dåligt var som sagt bristen på laddare. 
 
 Vad skall jag göra nästa gång?
-Nästa gång skall jag eventuellt försöka avsluta mitt post system, och fortsätta jobba med sidan i helhet.  
+Nästa gång skall jag eventuellt försöka avsluta mitt post system, och fortsätta jobba med sidan i helhet. 
+ -------------------------------------------------------------------------------------------------------------------------
+
+Datum 2019-05-09
+
+Vad har jag gjort idag? 
+Idag har jag påbörjat arkivering/arkitekturen på sidan. Jag har även fått reda på mitt preliminära betyg(D).
+
+Vad gick bra och vad gick dåligt?
+Det som gick bra är att jag är ganska säker på att jag förstår hur man skulle ha gjort om man hade gjort det. Det som gick dåligt var att jag inte har byggt min sida på ett sånt sätt att jag kunde använda den arkitektur-uppbyggnaden. 
+
+Vad skall jag göra nästa gång?
+Nästa gång skall jag eventuellt fortsätta bygga på min sida så jag kan komplettera upp till (C) nivå. ((BCRYPT, posta, authorization))
